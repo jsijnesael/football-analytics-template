@@ -1,0 +1,7 @@
+pandas
+matplotlib
+statsbombpy
+mplsoccer
+jupyter
+pyarrow
+pytest
